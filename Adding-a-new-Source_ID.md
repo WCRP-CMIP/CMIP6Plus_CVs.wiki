@@ -36,7 +36,9 @@ The next step is to ensure that all the relevant model components are located in
 
 New model components are added using the form [here](https://airtable.com/appaZflpqbFjA6pwV/pagqJEvxGG1SfUgU8/form)
 
-## 3. Once you have checked off all the components of steps 1 and two, the submission for an activity is simply to fill out the form below: 
+## 3. Adding source_id information
+
+Once you have checked off all the components of steps 1 and two, the submission for an activity is simply to fill out the form below: 
 
 <a href='https://airtable.com/appaZflpqbFjA6pwV/pagkhH1hMUCAlPvUN/form'>Submit a new source_id</a>
 > 
