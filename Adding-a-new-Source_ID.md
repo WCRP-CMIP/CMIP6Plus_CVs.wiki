@@ -2,6 +2,16 @@
 
 There are a series of steps needed to add a new source ID. These are mostly automated, and will be described here. 
 
+<img width='100px' style='fill:red;' src='https://raw.githubusercontent.com/WCRP-CMIP/CMIP6Plus_CVs/main/.github/.wiki/CMIP6plus.svg'/>
+<img width='100px' style='fill:red;' src='https://raw.githubusercontent.com/WCRP-CMIP/CMIP6Plus_CVs/main/.github/.wiki/CMIP6plus.svg'/>
+<img width='100px' style='fill:red;' src='https://raw.githubusercontent.com/WCRP-CMIP/CMIP6Plus_CVs/main/.github/.wiki/CMIP6plus.svg'/>
+<img width='100px' style='fill:red;' src='https://raw.githubusercontent.com/WCRP-CMIP/CMIP6Plus_CVs/main/.github/.wiki/CMIP6plus.svg'/>
+<img width='100px' style='fill:red;' src='https://raw.githubusercontent.com/WCRP-CMIP/CMIP6Plus_CVs/main/.github/.wiki/CMIP6plus.svg'/>
+<img width='100px' style='fill:red;' src='https://raw.githubusercontent.com/WCRP-CMIP/CMIP6Plus_CVs/main/.github/.wiki/CMIP6plus.svg'/>
+<img width='100px' style='fill:red;' src='https://raw.githubusercontent.com/WCRP-CMIP/CMIP6Plus_CVs/main/.github/.wiki/CMIP6plus.svg'/>
+<img width='100px' style='fill:red;' src='https://raw.githubusercontent.com/WCRP-CMIP/CMIP6Plus_CVs/main/.github/.wiki/CMIP6plus.svg'/>
+
+
 ## Contents
 1. **Prerequisites**: github user-name, ensure that activity id, institutions and license types are registered. 
 2. Add model components. 
@@ -29,12 +39,16 @@ There are a series of steps needed to add a new source ID. These are mostly auto
 > ### Institutions and Cohorts
 > > Validated institutions need to be updated in the [institutions list](https://airtable.com/embed/appaZflpqbFjA6pwV/shrS5whfWbtBD3uEh?backgroundColor=purple&layout=card&viewControls=on). Additional institutions may be added using <link tbc> and require a valid ROR. Go to <link to wiki page> to find out what this is and how to get your institution added. 
 
-> > Verified cohorts can be found <link tbc> and any missing ones added using <link tbc>.
+> > Verified consortiums can be found [here](https://github.com/PCMDI/mip-cmor-tables/blob/main/MIP_consortiums.json) and any missing ones added using <link tbc>.
 
 ## 2. Model Components 
-> The next step is to ensure that all the relevant model components are located in <link to mip tables file>
+> The next step is to ensure that all the relevant model components are located in [the MIP Tables](https://github.com/PCMDI/mip-cmor-tables/blob/main/Auxillary_files/MIP_model_components.json)
 
 > New model components are added using the form [here](https://airtable.com/appaZflpqbFjA6pwV/pagqJEvxGG1SfUgU8/form)
+
+<img width='100%' style='fill:red;' src='https://raw.githubusercontent.com/WCRP-CMIP/CMIP6Plus_CVs/main/.github/.wiki/model_components.png'/>
+
+
 
 ## 3. Adding source_id information
 
@@ -42,6 +56,9 @@ There are a series of steps needed to add a new source ID. These are mostly auto
 
 > <a href='https://airtable.com/appaZflpqbFjA6pwV/pagkhH1hMUCAlPvUN/form'>Submit a new source_id</a>
 > > 
+
+<img width='100%' style='fill:red;' src='https://raw.githubusercontent.com/WCRP-CMIP/CMIP6Plus_CVs/main/.github/.wiki/source_id.png'/>
+
 
 
 
