@@ -1,4 +1,6 @@
 # Welcome to the CMIP6Plus_CVs wiki!
+<img width='100px' style='fill:red;' src='https://raw.githubusercontent.com/WCRP-CMIP/CMIP6Plus_CVs/main/.github/.wiki/CMIP6plus.svg'/>
+
 
 This page outlines building guidance to register and contribute to the CMIP6Plus phase. We will update this page with new information as it becomes available.
 
